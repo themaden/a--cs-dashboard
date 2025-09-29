@@ -1,0 +1,44 @@
+[
+  {
+    "id": "Z1",
+    "channel": "email",
+    "subject": "Kargom hala teslim edilmedi",
+    "body": "Siparişim 5 gündür kargoda görünmüyor, teslimat gecikiyor. Takip numarası çalışmıyor.",
+    "customer_id": "C101"
+  },
+  {
+    "id": "Z2",
+    "channel": "chat",
+    "subject": "Ödeme hatası",
+    "body": "Kartımdan iki kere çekim yapılmış, iade istiyorum.",
+    "customer_id": "C102"
+  },
+  {
+    "id": "Z3",
+    "channel": "email",
+    "subject": "Ürün kırık geldi",
+    "body": "Paket açıldığında ürün kırık ve çalışmıyor. İade veya değişim talep ediyorum.",
+    "customer_id": "C103"
+  },
+  {
+    "id": "Z4",
+    "channel": "phone",
+    "subject": "Teşekkürler hızlı destek",
+    "body": "Canlı chat ekibi çok hızlı çözdü, memnun kaldım.",
+    "customer_id": "C104"
+  },
+  {
+    "id": "Z5",
+    "channel": "email",
+    "subject": "Hesabımda giriş problemi",
+    "body": "Şifre sıfırlama linki gelmiyor, üyelik ve giriş sorunları yaşıyorum.",
+    "customer_id": "C105"
+  },
+  {
+    "id": "Z6",
+    "channel": "whatsapp",
+    "subject": "Teslimat adresi güncelleme",
+    "body": "Kargo adresimi değiştirmek istiyorum. Kurye yanlış adrese gidiyor.",
+    "customer_id": "C106"
+  }
+]
